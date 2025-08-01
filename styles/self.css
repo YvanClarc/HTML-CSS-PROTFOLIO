@@ -1,0 +1,110 @@
+/* Background Gradient for the Whole Page */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(to bottom, #1C1C1C 0%, #9900ff 100%);
+  color: white;
+}
+
+/* Main Box Container */
+#box-info {
+  background-color: #1C1C1C;
+  width: 90%;
+  max-width: 1500px;
+  height: 850px;
+  margin: 100px auto;
+  border-radius: 50px;
+  box-shadow: 0 0 50px rgba(0, 0, 0, 1);
+  box-sizing: border-box;
+  padding: 30px;
+  position: relative;
+}
+
+/* Profile Placement */
+#profile {
+  position: relative;
+  top: -20px;
+  left: 1200px;
+  width: 0px;
+}
+
+/* Portfolio Header */
+.portfolio {
+  text-align: center;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-top: 20px;
+  color: white;
+}
+
+/* Navigation Bar Container */
+.navigation-bar {
+  background-color: #1C1C1C;
+  width: 100%;
+  border-style: solid;
+  border-color: rgb(43, 41, 41);
+  border-radius: 50px;
+  position: relative;
+  margin-top: 20px;
+  padding: 0;
+}
+
+/* Navigation List */
+.navigation-bar ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+/* Navigation Items */
+.navigation-bar li {
+  margin: 0;
+}
+
+/* Navigation Links */
+.navigation-bar a {
+  display: block;
+  padding: 15px 25px;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+  border-radius: 10px;
+}
+
+/* Hover Effect */
+.navigation-bar a:hover {
+  background-color: #9900ff;
+}
+
+p {
+  position: relative;
+  font-size: 30px;
+  line-height: 1.8;
+  color: #e0e0e0;
+}
+.Intro p{
+  width: 800px;
+}
+h3{
+  position: relative;
+}
+
+.diane {
+  width: 300px;        /* adjust size */
+  height: auto;
+  margin-left: 200px;
+  border-style: solid;
+  border-color: #9900ff;
+  border-radius: 50%; 
+  object-fit: cover;
+}
+
+.intro-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 30px; /* space between text and image */
+}
